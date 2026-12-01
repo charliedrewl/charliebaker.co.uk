@@ -27,13 +27,14 @@ Charlie Baker's portfolio website. This file explains where everything lives and
 | `cal-embed.js` | Swaps the design's booking panel for the real Cal.com calendar (section and pop-up) |
 | `_source/pages/` | Copies of the canvas pages: 4 desktop pages, plus 4 mobile boards kept as a backup |
 | `_tools/build.py` | Turns `_source/pages` into the live pages |
+| `_tools/make_mobile.py` | Refreshes the 4 mobile boards from the desktop pages |
 | `DESIGN.md` | The look: colours, type, spacing, components and rules |
 | `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml`, `404.html` | Hosting files. Leave them alone |
 
 ## How a change goes live
 
 1. **Design it on the canvas.** Make the change on the page board in Claude Design. Try-outs go on a new board next to the original, never on an approved board. Charlie picks the direction, then it's made on the real board.
-2. **Update the mobile board too.** Each page has a "· Mobile" board next to it, a 390px-wide copy of the desktop page. When a desktop page changes, its mobile board must be refreshed from it, or the two drift apart.
+2. **Update the mobile board too.** Each page has a "· Mobile" board next to it, a 390px-wide copy of the desktop page. When a desktop page changes, run `python3 _tools/make_mobile.py` and upload the refreshed mobile files to the canvas, or the two drift apart.
 3. **Copy the page into this repo.** Save the changed `Charlie-Baker-<page>.dc.html` files from the canvas into `_source/pages/`. Copy any new images or videos from the canvas `assets/` folder into `assets/` at the same path.
 4. **Build.** From the top of the repo, run `python3 _tools/build.py`. It must end with "All good". If it lists missing assets or new uploaded images, fix those first.
 5. **Check.** Look at the changed pages locally at desktop (1440), laptop (1024) and phone (390) widths, with no console errors.
