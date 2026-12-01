@@ -8,7 +8,7 @@
   css.textContent =
     '.cb-bk.has-cal .cb-bk-body,.cb-bk.has-cal .cb-bk-go{display:none!important}' +
     '.cb-bk.has-cal{height:auto}' +
-    '.cb-cal{width:100%;min-height:460px;overflow:auto;background:#fff}' +
+    '.cb-cal{width:100%;min-height:420px;overflow:auto;background:#fff}' +
     '.cb-cal iframe{display:block}' +
     '@media (min-width:761px){.cb-book .cb-cal{max-width:460px;margin:0 auto}.bkm .cb-cal{zoom:.82}}';
   document.head.appendChild(css);
@@ -23,7 +23,7 @@
     bk.appendChild(host); bk.classList.add('has-cal');
     Cal('init', ns, { origin: 'https://app.cal.com' });
     Cal.ns[ns]('inline', { elementOrSelector: '#' + host.id, calLink: LINK, config: { layout: 'month_view', theme: 'light' } });
-    Cal.ns[ns]('ui', { theme: 'light', hideEventTypeDetails: true, layout: 'month_view', styles: { body: { background: '#ffffff' } }, cssVarsPerTheme: { light: { 'cal-brand': '#121212', 'cal-bg-muted': '#ffffff' } } });
+    Cal.ns[ns]('ui', { theme: 'light', hideEventTypeDetails: true, layout: 'month_view', styles: { body: { background: '#ffffff' } }, cssVarsPerTheme: { light: { 'cal-brand': '#121212', 'cal-bg-muted': '#ffffff', 'cal-border-booker': '#ffffff', 'cal-border-booker-width': '0px' } } });
   }
   function scan() { raf = 0; var l = document.querySelectorAll('.cb-bk'); for (var i = 0; i < l.length; i++) mount(l[i]); }
   function soon() { if (!raf) raf = requestAnimationFrame(scan); }

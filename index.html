@@ -3203,6 +3203,14 @@ html.lb-lock{overflow:hidden}
   section.cbw .cbw-proj{scroll-margin-top:124px}
 }
 </style>
+<style id="bk-fix">
+.cb-book-av{width:56px;height:56px;border-radius:12px;object-fit:cover;display:block;flex:none;margin:0 0 28px}
+.cb-bk-head{display:none!important}
+.cb-bk{border:0!important;background:transparent!important}
+.bkm-card .cb-bk{border-top:0!important}
+.bkm-top{margin-bottom:12px}
+@media (max-width:760px){.cb-book-av{width:48px;height:48px;border-radius:10px;margin-bottom:22px}.cb-book-r{padding:8px 12px 24px}}
+</style>
 </helmet>
 <div data-hl-root="1" style="--ln: {{line}}; font-family: Geist, sans-serif; background: #ffffff; color: #121212; width: 100%; position: relative; overflow: clip; -webkit-font-smoothing: antialiased">
 
@@ -3309,7 +3317,7 @@ html.lb-lock{overflow:hidden}
 
 <!-- row 8: book a call. The panel is the Cal.com booker for this design; days open cal.com/charlie-baker/intro on that date. In the build, swap the panel for the Cal.com inline embed (calLink "charlie-baker/intro") -->
 <section id="book" class="hl-row cb-book" aria-label="Let’s chat" style="border-left: 1px solid {{line}}; border-right: 1px solid {{line}}; margin: 0">
-<div class="cb-book-l">
+<div class="cb-book-l"><img class="cb-book-av" src="/assets/img/avatar.jpg" alt="Charlie Baker" width="56" height="56">
 <p class="cbw-eyebrow">Let’s chat</p>
 <h2 class="cb-book-h" style="letter-spacing: {{tracking}}"><span style="background: linear-gradient(90deg, #1A28F3 0%, #C0ABF0 38%, #D6A6E5 68%, #F15CB7 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent">Let’s talk.</span><br>Pick a time that suits you.</h2>
 <p class="cb-book-p">No pitch deck, no pressure. Tell me what you’re working on and we’ll work out together if and how I can help.</p>
