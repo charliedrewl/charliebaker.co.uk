@@ -29,6 +29,7 @@ Charlie Baker's portfolio website. This file explains where everything lives and
 | `_tools/build.py` | Turns `_source/pages` into the live pages |
 | `_tools/make_mobile.py` | Refreshes the 4 mobile boards from the desktop pages |
 | `DESIGN.md` | The look: colours, type, spacing, components and rules |
+| `WORKING-ON-THE-SITE.md` | The detailed working guide for Claude: tools, publishing, gotchas |
 | `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml`, `404.html` | Hosting files. Leave them alone |
 
 ## How a change goes live
