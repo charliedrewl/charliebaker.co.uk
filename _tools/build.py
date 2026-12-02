@@ -34,10 +34,10 @@ BLOBS = {
 
 # Canvas page -> (output file, web address, browser-tab title, search description)
 PAGES = {
-    'portfolio': ('index.html', '/', 'Charlie Baker · Senior Designer & Engineer',
-                  'Charlie Baker, senior designer and engineer. Product design, design systems, marketing sites, UX strategy and brand for PepsiCo, Mozilla, Google Cloud, Disney and more.'),
+    'portfolio': ('index.html', '/', 'Charlie Baker · Senior UX & Product Designer',
+                  'Charlie Baker, senior UX and product designer. Product design, design systems, marketing sites, UX strategy and brand for PepsiCo, Mozilla, Google Cloud, Disney and more.'),
     'about': ('about/index.html', '/about/', 'About · Charlie Baker',
-              'About Charlie Baker: senior designer and engineer, design partner to product and marketing teams for over 13 years.'),
+              'About Charlie Baker: senior UX and product designer, design partner to product and marketing teams for over 13 years.'),
     'work': ('work/index.html', '/work/', 'Work · Charlie Baker',
              'Selected work by Charlie Baker: product design, design systems, marketing sites, UX strategy and brand activations.'),
     'clients': ('clients/index.html', '/clients/', 'Clients · Charlie Baker',

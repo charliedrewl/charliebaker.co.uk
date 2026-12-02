@@ -56,7 +56,7 @@ Each page also has a `-mobile` board. The "Work library" canvas page holds every
 
 ## Content rules
 
-- Charlie is positioned as a senior designer and engineer and design partner, with 13+ years of experience, based in the United Kingdom. He is not presented as Drewl's co-founder, and the site doesn't say "freelancer".
+- Charlie is positioned as a senior UX and product designer and design partner, with 13+ years of experience, based in the United Kingdom. He is not presented as Drewl's co-founder, and the site doesn't say "freelancer".
 - Don't mention Drewl, Interface.House or his university anywhere on the site. Don't mention Spain.
 - Show work as Charlie's own. Only name a client when the Drive index lists its Client_status as Known.
 - Lead with video. Spread work across clients so no single project dominates.
