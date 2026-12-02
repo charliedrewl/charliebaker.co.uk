@@ -70,12 +70,13 @@ Each page also has a `-mobile` board. The "Work library" canvas page holds every
 - **The booking calendar only works on the live site.** Claude Design can't load Cal.com, so the canvas shows a mock calendar. `cal-embed.js` replaces it with the real one on the live site. Mobile shows dates, then times. Desktop shows them side by side.
 - **Cal.com account:** the account and event are still named "Drewl" ("Introduction with Drewl"). The site hides this, but booking confirmations and emails show it. Rename them in Cal.com. The "Cal.com" logo under the calendar disappears once "Disable Cal.com branding" is switched on in Cal.com (may need a paid plan).
 - **Mobile layout** lives in each page's `mob-fix`, `mob-fix2` and `bk-fix` style blocks (breakpoint 760px).
-- **Still to do:** LinkedIn, X and Privacy policy links still point to `#`. 56 pieces of work have no confirmed client name yet.
+- **Still to do:** The Privacy policy link still points to `#`. 56 pieces of work have no confirmed client name yet.
 
 ## Change log
 
 Newest first. Add a line for every change you publish.
 
+- 2026-12-02: Social links: LinkedIn (linkedin.com/in/charlie-george-baker) and X (x.com/charliegbaker) icons now link to Charlie's profiles on every page, desktop and mobile, opening in a new tab.
 - 2026-12-01: Added `_source`, `_tools/build.py`, README and DESIGN.md so the site can be rebuilt from this repo alone.
 - 2026-12-01: Booking: real Cal.com calendar embedded in the Let's chat section and pop-up. Photo moved next to "Let's talk".
 - 2026-12-01: YouTube links. HTTPS enforced.
